@@ -14,7 +14,7 @@ Learning Beyond What Humans Can Demonstrate</h1>
 </p>
 
 <p align="center">
-    <img src="img/corl_2026_logo.png" height="31" alt="CoRL"> <strong>2026</strong>
+    <img src="img/corl_2026_logo.png" height="31" alt="CoRL 2026">
 </p>
 
 <div align="center">
