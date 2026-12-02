@@ -13,6 +13,10 @@ Learning Beyond What Humans Can Demonstrate</h1>
     <img src="img/ucirvine-blue.png" height="20" alt="UC Irvine">
 </p>
 
+<p align="center">
+    <img src="img/corl_2026_logo.png" height="31" alt="CoRL"> <strong>2026</strong>
+</p>
+
 <div align="center">
 
 [![Paper](https://img.shields.io/badge/arXiv-2609.24996-maroon.svg)](https://arxiv.org/abs/2609.24996)
@@ -275,10 +279,10 @@ maintainers.
 ## Citation
 
 ```bibtex
-@article{song2026glide,
+@inproceedings{song2026glide,
   title={Learning Beyond What Humans Can Demonstrate},
   author={Song, Yuchen and Mittal, Aditya and Jain, Unnat},
-  journal={arXiv preprint arXiv:2609.24996},
+  booktitle={Conference on Robot Learning (CoRL)},
   year={2026}
 }
 ```
